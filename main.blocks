@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="%UuQ.kUfJrmaWOh~]GJA" x="297" y="-219"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="basic_show_icon" id="9SKkVMt+qz8F,-qWg]5|"><field name="i">IconNames.Sad</field><next><block type="device_pause" id="HPMf/TAfE-3[KDf%b|K)"><value name="pause"><shadow type="timePicker" id="-{2U@abIFuE6srWy/^fb"><field name="ms">1000</field></shadow></value><next><block type="basic_show_icon" id="SVc7r@):PtoCJ=lt$m+X"><field name="i">IconNames.Happy</field></block></next></block></next></block></statement></block><block type="pxt-on-start" id="6i~g_7kO|n4x0@EO/F*n" x="1" y="-173"><statement name="HANDLER"><block type="basic_show_icon" id="jfN$PmB/VQ#J=!1;b%s0"><field name="i">IconNames.Happy</field></block></statement></block><block type="device_button_event" id="]l;q}k4:lBV!.7kDG?xz" x="0" y="0"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="HJ8?Z_Z`INRuKnkYVK`D"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="device_pause" id="3/=s8UVNW{lLzf^I_md5"><value name="pause"><shadow type="timePicker" id="hif4aE)vo9v5}`B{AK/k"><field name="ms">1000</field></shadow></value><next><block type="basic_show_icon" id="lp4m#`3.mAN.?rp:80`~"><field name="i">IconNames.Happy</field></block></next></block></next></block></statement></block></xml>
